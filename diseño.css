@@ -1,0 +1,109 @@
+body {
+  background: linear-gradient(to right, #05071e, #131428);
+  text-align: center;
+  color: #e8e7f7;
+  font-family: "Roboto", sans-serif;
+}
+
+h1 {
+  text-align: center;
+  font-family: "Quicksand", monospace;
+  font-style: italic;
+  text-shadow: 2px 2px 8px #524dd3;
+  margin: 30px auto;
+  border: solid 1px #524dd3;
+  display: inline-block;
+  background: linear-gradient(to right, #131428, #1f2240);
+  border-radius: 20px;
+  color: #ffffff;
+  padding: 10px 25px;
+}
+h1:hover{
+    background: linear-gradient(to right, #141b6d, #4d518b);
+    transform: scale(1.02);
+}
+
+h2 {
+  text-align: center;
+  box-shadow: 0px 0px 10px rgba(82, 77, 211, 0.6);
+  border-radius: 20px;
+  border: 1px solid #524dd3;
+  background: linear-gradient(to right, #05071e, #131428);
+  color: #ffffff;
+  padding: 8px;
+}
+
+li {
+  font-weight: bold;
+  text-align: left;
+  color: #e8e7f7;
+}
+
+.contenedor {
+  justify-content: space-around;
+  align-items: flex-start;
+  display: flex;
+  width: 990;
+  height: 440px;
+  background-color: #0f112b;
+  border-radius: 40px;
+  box-shadow: 0px 0px 20px rgba(82, 77, 211, 0.2);
+  padding: 20px;
+}
+
+/* Columnas del tablero */
+.tablero1,
+.tablero2,
+.tablero3 {
+  margin: 10px;
+  border: 1px solid #2a2a4a;
+  border-radius: 12px;
+  padding: 10px;
+  min-height: 280px;
+  color: #e8e7f7;
+  transition: all 0.3s ease;
+}
+
+.tablero1 {
+  background: linear-gradient(to bottom, #1f2240, #252870);
+  box-shadow: 4px 4px 10px rgba(82, 77, 211, 0.25);
+}
+
+.tablero2 {
+  background: linear-gradient(to bottom, #1f2240, #252870);
+  box-shadow: 6px 6px 12px rgba(82, 77, 211, 0.3);
+}
+
+.tablero3 {
+  background: linear-gradient(to bottom, #1f2240, #252870);
+  box-shadow: 8px 8px 14px rgba(82, 77, 211, 0.4);
+}
+
+/* Botones / enlaces */
+a {
+  padding: 8px 16px;
+  text-decoration: none;
+  color: #ffffff;
+  display: inline-block;
+  border: 1px solid #524dd3;
+  border-radius: 50px;
+  margin-top: 45px;
+  margin-right: 10px;
+  text-align: left;
+  font-family: "Poppins", sans-serif;
+  background-color: #524dd3;
+  transition: 0.3s;
+}
+
+a:hover {
+  background: color-mix(in srgb, #524dd3, white 25%);
+  color: #ffffff;
+  box-shadow: 0 0 10px #524dd3;
+}
+
+.tablero1:hover,
+.tablero2:hover,
+.tablero3:hover {
+  background: linear-gradient(to bottom, #252870, #1f2240);
+  transform: scale(1.02);
+}
